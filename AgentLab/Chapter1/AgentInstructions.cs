@@ -7,7 +7,7 @@ namespace AgentLab.Chapter1;
 public static class AgentInstructions
 {
     public const string AgentName = "FeaturePlanningCopilot";
-    public const string TestRepository = "https://github.com/joslat/LiLAgentFrameworkCourse";
+    public const string TestRepository = "https://github.com/Ragres/calculadora-kinlaig";
 
 
     public const string CoreInstructions = """
